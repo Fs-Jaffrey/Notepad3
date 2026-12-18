@@ -41,6 +41,11 @@ Notepad3 is a Windows-only Win32 C/C++ text editor built on Scintilla/Lexilla, d
 | `_HandleCmdCommands` | `CMD_*` |
 | `_HandleToolbarCommands` | `IDT_*` through `s_ToolbarDispatch[]` |
 
+### Toolbar buttons
+
+- Toolbar clicks reach `MsgCommand()` as the button's `IDT_*` id. [`_HandleToolbarCommands`](../../src/Notepad3.cpp#L9189-L9224) looks the id up in `s_ToolbarDispatch[]`, maps it to an `IDM_*` or `CMD_*` command and re-sends it with `SendWMCommand()`. Accelerator `CMD_*` ids are absent from menus, so `GetMenuState()` returns -1 and [`IsCmdEnabled`](../../src/Helpers.cpp#L811-L820) reports them enabled; toolbar buttons get their enabled state from `EnableTool()` in [`_UpdateToolbarDelayed`](../../src/Notepad3.cpp#L11829-L11878).
+- Adding a toolbar button touches five places: a free `IDT_*` id (from 11000) whose offset from `IDT_FILE_NEW` equals its `iBitmap` index; its slot in `s_tbbMainWnd[]`, before [`TBBUTTON_LAST_DEFAULT`](../../src/Notepad3.cpp#L316) when shown by default (the [`_InitGlobals`](../../src/Notepad3.cpp#L1168-L1179) token loop stops at `i < TBBUTTON_LAST_DEFAULT`); normal, hot and disabled tiles for both 16 px and 24 px appended to the six `res\Toolbar*.bmp` bitmaps, which are 32 bpp BI_RGB with alpha and black as the `CLR_DEFAULT` mask colour, with square tiles so width stays an exact multiple of the tile size ([`_CreateScaledToolbarImageList`](../../src/Notepad3.cpp#L3650-L3662) derives the tile count from width/height); an `IDT_*` tooltip in every locale `strings_*.rc`; and a [`Toolbar_GetButtons`](../../src/Dialogs.cpp#L6486-L6492) read cap above the button count.
+
 ## Libraries and external tools
 
 - `scintilla\` and `lexilla\`, each with NP3 patch records in its `np3_patches` folder and offline documentation in its `doc` folder. Read their current [Scintilla](../../scintilla/version.txt) and [Lexilla](../../lexilla/version.txt) version files instead of relying on copied version numbers.
