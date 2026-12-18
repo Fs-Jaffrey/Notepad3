@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Catatan Pemantauan"
     IDT_VIEW_PIN_ON_TOP      "Selalu di Atas"
     IDT_GREP_WIN_TOOL        "Cari dalam Berkas"
+    IDT_EDIT_SELECTALL       "Pilih Semua"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

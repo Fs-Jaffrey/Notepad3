@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Journal de surveillance"
     IDT_VIEW_PIN_ON_TOP      "Toujours visible"
     IDT_GREP_WIN_TOOL        "Chercher DANS les fichiers"
+    IDT_EDIT_SELECTALL       "Sélectionner tout"
+    IDT_EDIT_ENTER           "Entrée"
+    IDT_EDIT_BACKSPACE       "Retour arrière"
+    IDT_EDIT_TAB             "Tabulation"
+    IDT_EDIT_BACKTAB         "Maj+Tabulation"
 END
 
 STRINGTABLE

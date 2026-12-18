@@ -274,6 +274,12 @@ static TBBUTTON  s_tbbMainWnd[] = {
     { 7, IDT_EDIT_COPY, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
     { 8, IDT_EDIT_PASTE, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
     { 0, 0, 0, BTNS_SEP, { 0 }, 0, 0 },
+    { 32, IDT_EDIT_SELECTALL, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
+    { 33, IDT_EDIT_ENTER, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
+    { 34, IDT_EDIT_BACKSPACE, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
+    { 35, IDT_EDIT_TAB, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
+    { 36, IDT_EDIT_BACKTAB, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
+    { 0, 0, 0, BTNS_SEP, { 0 }, 0, 0 },
     { 9, IDT_EDIT_FIND, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
     { 10, IDT_EDIT_REPLACE, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 },
     { 0, 0, 0, BTNS_SEP, { 0 }, 0, 0 },
@@ -307,7 +313,7 @@ static TBBUTTON  s_tbbMainWnd[] = {
     { 26, IDT_VIEW_CHASING_DOCTAIL, TBSTATE_ENABLED, BTNS_BUTTON, { 0 }, 0, 0 }
 };
 // don't show buttons beyond this TBBUTTON[] index:
-constexpr int TBBUTTON_LAST_DEFAULT = 39;
+constexpr int TBBUTTON_LAST_DEFAULT = 45;
 
 WCHAR              TBBUTTON_DEFAULT_IDS[256] = { L'\0' };  // filled in _InitGlobals()
 extern const WCHAR* const TBBUTTON_DEFAULT_IDS_OLD = L"1 32 2 4 3 28 0 5 6 0 7 8 9 0 10 11 0 30 0 12 0 24 26 0 22 23 0 13 14 0 27 0 15 0 25 0 17";
@@ -9154,6 +9160,11 @@ static const struct { unsigned idt; unsigned idm; } s_ToolbarDispatch[] = {
     { IDT_EDIT_REDO,               IDM_EDIT_REDO },
     { IDT_EDIT_CUT,                IDM_EDIT_CUT },
     { IDT_EDIT_PASTE,              IDM_EDIT_PASTE },
+    { IDT_EDIT_SELECTALL,          IDM_EDIT_SELECTALL },
+    { IDT_EDIT_ENTER,              CMD_ENTER_RETURN },
+    { IDT_EDIT_BACKSPACE,          CMD_DELETEBACK },
+    { IDT_EDIT_TAB,                CMD_TAB },
+    { IDT_EDIT_BACKTAB,            CMD_BACKTAB },
     { IDT_EDIT_FIND,               IDM_EDIT_FIND },
     { IDT_EDIT_REPLACE,            IDM_EDIT_REPLACE },
     { IDT_GREP_WIN_TOOL,           IDM_GREP_WIN_SEARCH },
@@ -11848,6 +11859,12 @@ static void  _UpdateToolbarDelayed()
     EnableTool(Globals.hwndToolbar, IDT_EDIT_CUT, !b1 && !ro);
     EnableTool(Globals.hwndToolbar, IDT_EDIT_COPY, !b1 && !ro);
     EnableTool(Globals.hwndToolbar, IDT_EDIT_CLEAR, !b1 && !ro);
+
+    EnableTool(Globals.hwndToolbar, IDT_EDIT_SELECTALL, b2);
+    EnableTool(Globals.hwndToolbar, IDT_EDIT_ENTER, !ro);
+    EnableTool(Globals.hwndToolbar, IDT_EDIT_BACKSPACE, !ro);
+    EnableTool(Globals.hwndToolbar, IDT_EDIT_TAB, !ro);
+    EnableTool(Globals.hwndToolbar, IDT_EDIT_BACKTAB, !ro);
 
     EnableTool(Globals.hwndToolbar, IDT_VIEW_TOGGLEFOLDS, b2 && (FocusedView.CodeFoldingAvailable && FocusedView.ShowCodeFolding));
 

@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Nhật ký theo dõi (&M)"
     IDT_VIEW_PIN_ON_TOP      "Luôn ở trên cùng"
     IDT_GREP_WIN_TOOL        "Tìm kiếm trong tệp"
+    IDT_EDIT_SELECTALL       "Chọn tất cả"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

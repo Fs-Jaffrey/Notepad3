@@ -120,6 +120,11 @@
 #define IDT_GREP_WIN_TOOL               11029
 #define IDT_VIEW_RESETZOOM              11030
 #define IDT_VIEW_NEW_WINDOW             11031
+#define IDT_EDIT_SELECTALL              11032
+#define IDT_EDIT_ENTER                  11033
+#define IDT_EDIT_BACKSPACE              11034
+#define IDT_EDIT_TAB                    11035
+#define IDT_EDIT_BACKTAB                11036
 
 #define IDS_MUI_APPTITLE_ELEVATED       12006
 #define IDS_MUI_APPTITLE_PASTEBOARD     12007

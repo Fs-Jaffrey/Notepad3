@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Καταγραφή εποπτείας"
     IDT_VIEW_PIN_ON_TOP      "Πάντα στην κορυφή"
     IDT_GREP_WIN_TOOL        "Αναζήτηση σε αρχεία"
+    IDT_EDIT_SELECTALL       "Επιλογή όλων"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

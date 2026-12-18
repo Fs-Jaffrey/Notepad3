@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Denník monitorovania"
     IDT_VIEW_PIN_ON_TOP      "Vždy na vrchu"
     IDT_GREP_WIN_TOOL        "Vyhľadávať v súboroch"
+    IDT_EDIT_SELECTALL       "Vybrať všetko"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "İzleme günlüğü"
     IDT_VIEW_PIN_ON_TOP      "Pencereyi üste sabitle"
     IDT_GREP_WIN_TOOL        "Dosyalarda ara"
+    IDT_EDIT_SELECTALL       "Tümünü seç"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

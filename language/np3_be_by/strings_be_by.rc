@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Назіранне за файлам"
     IDT_VIEW_PIN_ON_TOP      "Зверху іншых вокнаў"
     IDT_GREP_WIN_TOOL        "Шукаць у файлах"
+    IDT_EDIT_SELECTALL       "Вылучыць усё"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

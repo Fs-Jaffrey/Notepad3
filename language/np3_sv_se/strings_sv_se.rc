@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Övervakningslogg"
     IDT_VIEW_PIN_ON_TOP      "Alltid överst"
     IDT_GREP_WIN_TOOL        "Sök i filer"
+    IDT_EDIT_SELECTALL       "Markera allt"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Skift+Tab"
 END
 
 STRINGTABLE

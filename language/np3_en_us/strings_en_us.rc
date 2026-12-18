@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "Monitoring Log"
     IDT_VIEW_PIN_ON_TOP      "Always On Top"
     IDT_GREP_WIN_TOOL        "Search in Files"
+    IDT_EDIT_SELECTALL       "Select All"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

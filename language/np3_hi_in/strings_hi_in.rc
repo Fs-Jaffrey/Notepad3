@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "लॉग निगरानी"
     IDT_VIEW_PIN_ON_TOP      "हमेशा ऊपर रखें"
     IDT_GREP_WIN_TOOL        "फ़ाईल में ढूँढे"
+    IDT_EDIT_SELECTALL       "सभी चुनें"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

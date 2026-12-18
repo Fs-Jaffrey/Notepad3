@@ -95,6 +95,11 @@ BEGIN
     IDT_VIEW_CHASING_DOCTAIL "ログ監視用モード"
     IDT_VIEW_PIN_ON_TOP      "常に手前に表示"
     IDT_GREP_WIN_TOOL        "ファイル群から検索"
+    IDT_EDIT_SELECTALL       "すべて選択"
+    IDT_EDIT_ENTER           "Enter"
+    IDT_EDIT_BACKSPACE       "Backspace"
+    IDT_EDIT_TAB             "Tab"
+    IDT_EDIT_BACKTAB         "Shift+Tab"
 END
 
 STRINGTABLE

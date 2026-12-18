@@ -6489,7 +6489,7 @@ int Toolbar_GetButtons(HANDLE hwnd, int cmdBase, LPWSTR lpszButtons, int cchButt
     WCHAR tchItem[32] = { L'\0' };
 
     StringCchCopy(tchButtons, COUNTOF(tchButtons), L"");
-    int const cnt = std::min<int>(50, static_cast<int>(SendMessage(static_cast<HWND>(hwnd), TB_BUTTONCOUNT, 0, 0)));
+    int const cnt = std::min<int>(64, static_cast<int>(SendMessage(static_cast<HWND>(hwnd), TB_BUTTONCOUNT, 0, 0)));
 
     for (int i = 0; i < cnt; i++) {
         TBBUTTON tbb = {};
